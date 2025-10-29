@@ -1,0 +1,7 @@
+{
+  "name": "GeoQuery AI",
+  "description": "An intelligent assistant that leverages Google Maps grounding to provide up-to-date, location-aware answers to your questions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
